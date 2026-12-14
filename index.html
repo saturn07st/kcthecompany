@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="KC — Kwonminsik Company. Beyond Music. Beyond Boundaries.">
+  <title>KC — Kwonminsik Company</title>
+  <script>
+    // Route visitors to the matching KC layout while keeping one GitHub Pages URL.
+    (() => {
+      const params = new URLSearchParams(window.location.search);
+      const forceDesktop = params.get("view") === "desktop";
+      const forceMobile = params.get("view") === "mobile";
+      const isMobile = forceMobile || (!forceDesktop && window.matchMedia("(max-width: 800px)").matches);
+      if (isMobile) {
+        const target = new URL("mobile/", window.location.href);
+        target.search = window.location.search;
+        target.hash = window.location.hash;
+        if (window.location.pathname !== target.pathname) {
+          window.location.replace(target.href);
+        }
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="KC Home">
+      <img src="assets/kc-logo-white.webp" alt="KC" class="brand-mark">
+      <span>Kwonminsik Company</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about" data-nav="about">ABOUT</a>
+      <a href="#news" data-nav="news">NEWS</a>
+    </nav>
+  </header>
+
+  <main id="fullpage">
+    <section class="page home" id="home" aria-label="Home">
+      <div class="home-stage">
+        <div class="home-backdrop" aria-hidden="true">KC</div>
+        <img class="home-group" src="assets/home-group.webp" alt="KC 아티스트 단체 이미지">
+        <img class="float-photo photo-a" src="assets/home-photo-1.webp" alt="">
+        <img class="float-photo photo-b" src="assets/home-photo-2.webp" alt="">
+        <img class="float-art art-a" src="assets/home-art-1.webp" alt="">
+        <img class="float-art art-b" src="assets/home-art-2.webp" alt="">
+        <img class="float-art art-c" src="assets/home-art-3.webp" alt="">
+        <img class="float-art art-d" src="assets/home-art-4.webp" alt="">
+        <div class="artist-line">SIK-K&nbsp; HAON&nbsp; VANGDALE&nbsp; JMIN&nbsp; NOWIMYOUNG</div>
+        <button class="hover-next home-next" type="button" data-go="about" aria-label="Go to About">
+          <span>SCROLL TO EXPLORE</span><b>↓</b>
+        </button>
+      </div>
+      <footer class="home-footer">
+        <img src="assets/collective-logo.webp" alt="KOLLECTIVE" class="collective">
+        <div class="socials">
+          <a href="https://www.youtube.com/@KCTHECOMPANY" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+          <a href="https://www.instagram.com/kcthecompany/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        </div>
+      </footer>
+    </section>
+
+    <section class="page about" id="about" aria-label="About KC">
+      <div class="about-visual">
+        <img src="assets/about-live.webp" alt="KC 아티스트 라이브 공연 사진">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">KWONMINSIK COMPANY</p>
+        <h1>ABOUT KC</h1>
+        <div class="description">
+          <p>KC는 Sik-K(식케이)가 이끄는 대한민국의 힙합 레이블입니다.</p>
+          <p>힙합을 기반으로 다양한 장르와 사운드를 탐구하며,<br>아티스트 각자의 개성과 음악적 가능성을 자유롭게 펼쳐 나갑니다.</p>
+          <p>Sik-K, HAON, JMIN, NOWIMYOUNG, VANGDALE 등<br>개성 있는 아티스트와 프로듀서들이 함께하며,<br>음악을 넘어 새로운 문화와 트렌드를 만들어갑니다.</p>
+          <p>국내 힙합 씬을 기반으로 글로벌 음악 시장까지 시야를 넓히며,<br>KC만의 독창적인 사운드와 비주얼을 선보입니다.</p>
+          <p>KC, Kwonminsik Company.</p>
+        </div>
+        <div class="section-controls">
+          <button type="button" data-go="home" aria-label="Previous page">↑</button>
+          <span>02 / 03</span>
+          <button type="button" data-go="news" aria-label="Next page">↓</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page news" id="news" aria-label="News">
+      <div class="news-inner">
+        <p class="eyebrow">LATEST UPDATES</p>
+        <h1>NEWS</h1>
+        <div class="news-grid">
+          <article class="news-card">
+            <img src="assets/news-antihero.webp" alt="ANTIHERO 앨범 이미지">
+            <div class="news-meta">2026.12.10</div>
+            <h2>Sik-K X Lil Moshpit</h2>
+            <p>[ANTIHERO] 합작 앨범</p>
+          </article>
+          <article class="news-card">
+            <img src="assets/news-ark.webp" alt="HAON ARK 이미지">
+            <div class="news-meta">2026.11.21</div>
+            <h2>HAON</h2>
+            <p>&lt;ARK&gt; 첫 단독 콘서트</p>
+          </article>
+          <article class="news-card">
+            <img src="assets/news-haon-album.webp" alt="HAON 정규 2집 이미지">
+            <div class="news-meta">2026.11.12</div>
+            <h2>HAON</h2>
+            <p>[i+em] 정규 2집</p>
+          </article>
+        </div>
+        <div class="section-controls news-controls">
+          <button type="button" data-go="about" aria-label="Previous page">↑</button>
+          <span>03 / 03</span>
+          <button type="button" data-go="home" aria-label="Back to top">↑↑</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

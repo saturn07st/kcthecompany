@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="KC — Kwonminsik Company">
+  <title>KC — Kwonminsik Company</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <button class="brand" type="button" data-page="home" aria-label="KC 홈으로 이동">
+        <img src="assets/kc-logo-white.webp" alt="KC 로고">
+        <span>Kwonminsik Company</span>
+      </button>
+      <nav class="top-nav" aria-label="페이지 메뉴">
+        <button type="button" data-page="about" aria-controls="about" aria-selected="false">ABOUT</button>
+        <button type="button" data-page="news" aria-controls="news" aria-selected="false">NEWS</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <section class="screen home-screen is-active" id="home" aria-label="KC 홈">
+        <div class="home-backdrop" aria-hidden="true">KC</div>
+        <img class="home-members" src="assets/home-group.webp" alt="KC 아티스트 단체 이미지">
+        <div class="artist-names">SIK-K&nbsp; HAON&nbsp; VANGDALE&nbsp; JMIN&nbsp; NOWIMYOUNG</div>
+        <footer class="home-social">
+          <a href="https://www.youtube.com/@KCTHECOMPANY" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+          <a href="https://www.instagram.com/kcthecompany/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        </footer>
+      </section>
+
+      <section class="screen about-screen" id="about" aria-label="KC 소개" hidden>
+        <div class="about-photo">
+          <img src="assets/about-live.webp" alt="KC 아티스트 라이브 공연 사진">
+        </div>
+        <div class="about-content">
+          <p class="section-kicker">KWONMINSIK COMPANY</p>
+          <h1>ABOUT KC</h1>
+          <div class="about-description">
+            <p>KC는 Sik-K(식케이)가 이끄는 대한민국의 힙합 레이블입니다.</p>
+            <p>힙합을 기반으로 다양한 장르와 사운드를 탐구하며,<br>아티스트 각자의 개성과 음악적 가능성을 자유롭게 펼쳐 나갑니다.</p>
+            <p>Sik-K, HAON, JMIN, NOWIMYOUNG, VANGDALE 등<br>개성 있는 아티스트와 프로듀서들이 함께하며,<br>음악을 넘어 새로운 문화와 트렌드를 만들어갑니다.</p>
+            <p>국내 힙합 씬을 기반으로 글로벌 음악 시장까지 시야를 넓히며,<br>KC만의 독창적인 사운드와 비주얼을 선보입니다.</p>
+            <p>KC, Kwonminsik Company.</p>
+          </div>
+          <div class="page-index">02 / 03</div>
+        </div>
+      </section>
+
+      <section class="screen news-screen" id="news" aria-label="KC 뉴스" hidden>
+        <div class="news-heading">
+          <p class="section-kicker">LATEST UPDATES</p>
+          <h1>NEWS</h1>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="assets/news-antihero.webp" alt="ANTIHERO 앨범 이미지">
+            <div class="news-copy"><time datetime="2026-12-10">2026.12.10</time><h2>Sik-K X Lil Moshpit</h2><p>[ANTIHERO] 합작 앨범</p></div>
+          </article>
+          <article class="news-item">
+            <img src="assets/news-ark.webp" alt="HAON ARK 이미지">
+            <div class="news-copy"><time datetime="2026-11-21">2026.11.21</time><h2>HAON</h2><p>&lt;ARK&gt; 첫 단독 콘서트</p></div>
+          </article>
+          <article class="news-item">
+            <img src="assets/news-haon-album.webp" alt="HAON 정규 2집 이미지">
+            <div class="news-copy"><time datetime="2026-11-12">2026.11.12</time><h2>HAON</h2><p>[i+em] 정규 2집</p></div>
+          </article>
+        </div>
+        <div class="page-index">03 / 03</div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
